@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:00:01+00:00",
+  "updated_at": "2026-12-02T19:30:01+00:00",
   "server": "HorizonXI",
   "provider": "PSXI",
   "source_urls": {
@@ -9,15 +9,15 @@
   },
   "byne": {
     "ah": {
-      "single": 5600,
-      "average": 5600,
-      "median": 5600,
-      "stock": 14
+      "single": 5800,
+      "average": 5800,
+      "median": 5800,
+      "stock": 0
     },
     "bazaar": {
       "lowest": 5400,
-      "median": 6000,
-      "listings": 15
+      "median": 5950,
+      "listings": 14
     }
   },
   "whiteshell": {
