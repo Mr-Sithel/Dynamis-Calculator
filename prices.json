@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:30:01+00:00",
+  "updated_at": "2026-12-11T19:00:01+00:00",
   "server": "HorizonXI",
   "provider": "PSXI",
   "source_urls": {
@@ -17,7 +17,7 @@
     "bazaar": {
       "lowest": 5750,
       "median": 5900,
-      "listings": 19
+      "listings": 15
     }
   },
   "whiteshell": {
@@ -28,9 +28,9 @@
       "stock": 19
     },
     "bazaar": {
-      "lowest": 8600,
+      "lowest": 8587,
       "median": 8700,
-      "listings": 17
+      "listings": 15
     }
   },
   "bronzepiece": {
@@ -41,9 +41,9 @@
       "stock": 14
     },
     "bazaar": {
-      "lowest": 7600,
-      "median": 7777,
-      "listings": 23
+      "lowest": 7587,
+      "median": 7763,
+      "listings": 24
     }
   }
 }
