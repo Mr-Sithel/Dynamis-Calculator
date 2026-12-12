@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:00:01+00:00",
+  "updated_at": "2026-12-12T13:30:01+00:00",
   "server": "HorizonXI",
   "provider": "PSXI",
   "source_urls": {
@@ -28,8 +28,8 @@
       "stock": 22
     },
     "bazaar": {
-      "lowest": 8680,
-      "median": 8798,
+      "lowest": 8600,
+      "median": 8790,
       "listings": 17
     }
   },
@@ -41,8 +41,8 @@
       "stock": 10
     },
     "bazaar": {
-      "lowest": 7500,
-      "median": 7789,
+      "lowest": 7499,
+      "median": 7700,
       "listings": 21
     }
   }
