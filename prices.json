@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:30:01+00:00",
+  "updated_at": "2027-01-01T13:00:01+00:00",
   "server": "HorizonXI",
   "provider": "PSXI",
   "source_urls": {
@@ -17,7 +17,7 @@
     "bazaar": {
       "lowest": 5600,
       "median": 5900,
-      "listings": 12
+      "listings": 10
     }
   },
   "whiteshell": {
